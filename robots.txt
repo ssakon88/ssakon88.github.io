@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /pinterest.html
+Sitemap: https://ssakon88.github.io/sitemap.xml
